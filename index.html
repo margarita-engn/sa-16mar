@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mi Florería Pétalos</title>
+<link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+<header class="header-scroll">
+    Bienvenidos a Mi Florería Pétalos 🌸  
+</header>
+
+<div class="contenedor">
+
+    <h2 class="texto-scroll">Venta de flores y tipos especiales</h2>
+  <ul>
+    <li><img src="https://cdn.pixabay.com/photo/2022/07/10/17/22/poppies-7313398_640.jpg" 
+         class="imagen-scroll" alt="Flores Rosas"></li>
+    <p>Flores rojas</p>
+    <li><img src="https://centralparty.pe/cdn/shop/files/PRECIO20.png?v=1739392995&width=1946" 
+         class="imagen-scroll" alt="Ramo de flores"></li>
+     <p>Ramo de flores</p>
+    <img src="https://www.floreriaswayta.com/386-large_default/rosas-y-flores-variadas.jpg" 
+         class="imagen-scroll" alt="Flores variadas">
+         <p>Flores Variadas</p>
+  </ul>
+</div>
+
+<script> 
+
+function revelarScroll() {
+    const elementos = document.querySelectorAll(".header-scroll, .texto-scroll, .imagen-scroll");
+
+    elementos.forEach(el => {
+        const rect = el.getBoundingClientRect();
+        const alturaVentana = window.innerHeight;
+
+        if (rect.top < alturaVentana - 50) {
+            el.classList.add("visible");
+        }
+    });
+}
+
+window.addEventListener("scroll", revelarScroll);
+revelarScroll();
+</script>
+
+</body>
+</html>
+
